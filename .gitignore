@@ -1,0 +1,11 @@
+# Private keys & secrets
+key.pem
+*.pem
+.env
+.env.*
+
+# Dependencies & WXT build outputs
+node_modules/
+extension/.output/
+extension/.wxt/
+*.zip
